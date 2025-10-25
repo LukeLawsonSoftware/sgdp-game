@@ -1,0 +1,40 @@
+{
+   "resources" : [
+    {
+        "name" : 1,
+        "failure_rate" : 0.1
+    },
+    {
+        "name" : 2,
+        "failure_rate" : 0.1
+    },
+    {
+        "name" : 3,
+        "failure_rate" : 0.05
+    },
+    {
+        "name" : 4,
+        "failure_rate" : 0.2
+    },
+    {
+        "name" : 5,
+        "failure_rate" : 0.15
+    },
+    {
+        "name" : 6,
+        "failure_rate" : 0
+    }
+   ],
+   "agents" : [
+    {
+        "name" : 1,
+        "goal" : 3,
+        "accessible_resources" : [1, 2, 3]
+    },
+    {
+        "name" : 2,
+        "goal" : 3,
+        "accessible_resources" : [2, 3, 4, 5, 6]
+    }
+   ]
+}
